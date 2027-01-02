@@ -8,6 +8,9 @@ This changelog is generated automatically from merged pull requests with [`auto-
 
 ### Merged
 
+- Add Grade Your Mail to Deliverability & Testing Tools ([#602](https://github.com/LLazyEmail/awesome-email-marketing/pull/602))
+- Add Coupon campaign profit check to Data Driven Email Marketing ([#601](https://github.com/LLazyEmail/awesome-email-marketing/pull/601))
+- Add Mailcheck and DMARC-Check to Deliverability & Testing Tools (supersedes #576) ([#596](https://github.com/LLazyEmail/awesome-email-marketing/pull/596))
 - Add Autotouch AI to Delivery, outbound & infrastructure-owned (supersedes #570) ([#599](https://github.com/LLazyEmail/awesome-email-marketing/pull/599))
 - Add Scrapevia Email Typo and Format Checker to Deliverability & Testing Tools (supersedes #579) ([#593](https://github.com/LLazyEmail/awesome-email-marketing/pull/593))
 - fix(website): update vulnerable dependencies in lockfile ([#613](https://github.com/LLazyEmail/awesome-email-marketing/pull/613))
